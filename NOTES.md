@@ -1,13 +1,14 @@
 # Notes
 
-**Line:** Tell your boss the slides due at nine were 97% done — I'm taking the other 3% to the grave.
+## Why the joke works
 
-**Character count:** 91 (limit 140), one sentence.
+The phone speaks like a dying movie character delivering final words, which makes the stakes feel absurdly grand for a battery warning. "Choose wisely" sets up a solemn, almost mystical choice — then the three options escalate from practical (the charger) to personal (your dignity) to the real punchline: the 2 a.m. text to an ex.
 
-## Why it should win
+The comedy is in the triage. At 3%, every tap genuinely is a decision, and the phone knows exactly which decision its owner is most likely to regret. It also flips the power dynamic: the phone is not begging for a charger, it is judging its owner with its last breath.
 
-- **The 3% is the punchline, not just the setup.** Most entries will treat 3% as a generic "I'm dying" cue; here the phone's last 3% is literally the missing 3% of the work, so the joke only works for this exact prompt.
-- **Specific unfinished task beats a generic goodbye.** Slides due at nine, a boss who must be told — a concrete, relatable deadline disaster instead of "tell my charger I loved her" (the first draft, cut for exactly that reason).
-- **Instantly clear on first read.** 97 + 3 = 100 does the math for the reader; no second pass needed, which matters in pairwise judging.
-- **Voice and stakes.** "Tell your boss" makes it the phone's dying instruction to its owner, and "to the grave" ends on the death word for a clean final beat.
-- **Room to spare.** At 91/140 characters it reads fast and confident rather than cramming in a second joke.
+## Constraints
+
+- One sentence, spoken by the phone itself.
+- 93 characters — comfortably under the 140-character limit, with room to spare rather than padding to fill it.
+- No setup needed: battery percentage, charger, and the ex-text are instantly understood.
+- The rule of three does the timing: two sensible options lull the reader, the third lands the laugh, and "2 a.m." adds a specific, recognisable scene instead of a generic "bad decision."

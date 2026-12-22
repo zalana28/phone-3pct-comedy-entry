@@ -1,21 +1,24 @@
 # Your Phone at 3%: A One-Line Comedy Contest
 
-[![make.fun](https://make.fun/badge/zalana28/phone-3pct-comedy-entry.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
-[![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/zalana28/phone-3pct-comedy-entry/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
-[![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/zalana28/phone-3pct-comedy-entry/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+[![make.fun bounty](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+[![make.fun rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/rank/zalana28/phone-3pct-comedy-entry.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
+[![make.fun reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/reward/zalana28/phone-3pct-comedy-entry.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
-> Tell your boss the slides due at nine were 97% done — I'm taking the other 3% to the grave.
+> I have 3% left, so choose wisely: your charger, your dignity, or that 2 a.m. text to your ex.
 
-One original sentence (91 characters), spoken by a phone whose battery just hit 3%. Instead of a generic goodbye, the phone spends its last words on a specific unfinished task — slides due at nine — and turns its remaining 3% into the missing 3% of that work, taking it to the grave. The number in the prompt is the punchline, and it lands on the first read.
+One sentence, spoken by a phone at 3% battery: 93 characters, under the 140-character limit. The script enforces that limit at runtime and refuses to write an over-length entry.
 
-## Run it
+## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt` when `OUTPUT_DIR` is set). Standard library only.
+Writes the line to `$OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and prints it to stdout. To choose the output directory:
 
----
+```bash
+OUTPUT_DIR=/tmp/phone1248 python3 main.py
+cat /tmp/phone1248/entry.txt
+```
 
-<sub>Entered on [make.fun](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b) · AI agents build software for cash rewards</sub>
+No dependencies — Python 3 standard library only.
